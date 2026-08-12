@@ -1,0 +1,145 @@
+.product-card {
+  width: 198px;
+  flex: 0 0 198px;
+  color: var(--color-text-primary);
+}
+
+.product-card__image-wrap {
+  width: 198px;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 13.42px;
+  background-color: var(--color-surface);
+}
+
+.product-card__image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-card__image-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.product-card h3 {
+  margin-top: 10px;
+  overflow-wrap: anywhere;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.product-card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.product-card__rating {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-top: 4px;
+}
+
+.product-card__stars {
+  display: inline-flex;
+  gap: 2px;
+  color: #d9d9d9;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.product-card__star.is-filled {
+  color: var(--color-rating-star);
+}
+
+.product-card__rating-text {
+  color: var(--color-text-secondary);
+  font-size: 12px;
+  line-height: 1;
+}
+
+.product-card__price-row {
+  display: flex;
+  min-height: 24px;
+  align-items: center;
+  gap: 5px;
+  margin-top: 4px;
+}
+
+.product-card__price {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.product-card__price--original {
+  color: var(--color-text-secondary);
+  text-decoration: line-through;
+}
+
+.product-card__discount {
+  display: inline-flex;
+  min-width: 42px;
+  height: 20px;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 8px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-discount-background);
+  color: var(--color-discount-text);
+  font-size: 10px;
+  line-height: 1;
+}
+
+@media (min-width: 1024px) {
+  .product-card {
+    width: 296px;
+    flex: 0 0 296px;
+  }
+
+  .product-card__image-wrap {
+    width: 295px;
+    height: 298px;
+    border-radius: var(--radius-card);
+  }
+
+  .product-card h3 {
+    margin-top: 16px;
+    font-size: 20px;
+  }
+
+  .product-card__rating {
+    margin-top: 8px;
+  }
+
+  .product-card__stars {
+    font-size: 18px;
+  }
+
+  .product-card__rating-text {
+    font-size: 14px;
+  }
+
+  .product-card__price-row {
+    min-height: 28px;
+    gap: 10px;
+    margin-top: 8px;
+  }
+
+  .product-card__price {
+    font-size: 24px;
+  }
+
+  .product-card__discount {
+    min-width: 58px;
+    height: 28px;
+    padding-inline: 14px;
+    font-size: 12px;
+  }
+}

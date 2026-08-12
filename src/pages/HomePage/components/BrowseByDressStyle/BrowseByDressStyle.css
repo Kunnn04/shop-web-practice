@@ -1,0 +1,151 @@
+.browse-dress-style {
+  padding-block: 10px 50px;
+  background-color: var(--color-background);
+}
+
+.browse-dress-style__panel {
+  padding: 40px 24px 27px;
+  border-radius: var(--radius-section-mobile);
+  background-color: var(--color-surface);
+}
+
+.browse-dress-style h2 {
+  max-width: 246px;
+  margin-inline: auto;
+  font-family: var(--font-family-heading);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+}
+
+.browse-dress-style__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.dress-style-card {
+  position: relative;
+  min-height: 190px;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background-color: var(--color-background);
+  color: inherit;
+  text-decoration: none;
+}
+
+.dress-style-card h3 {
+  position: relative;
+  z-index: 1;
+  padding: 16px 24px;
+  color: var(--color-text-primary);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.dress-style-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform-origin: center center;
+}
+
+.dress-style-card--casual img {
+  object-position: center 44%;
+  transform: translate(74%, -1%) scale(2.22);
+  transform-origin: center 44%;
+}
+
+.dress-style-card--formal img {
+  object-position: center 42%;
+  transform: translate(30%, 11%) scale(1.56);
+  transform-origin: center 42%;
+}
+
+.dress-style-card--party img {
+  object-position: center 42%;
+  transform: translate(12%, -7%) scale(1.3);
+  transform-origin: center 42%;
+}
+
+.dress-style-card--gym img {
+  object-position: center 42%;
+  transform: translate(20%, 11%) scale(1.1);
+  transform-origin: center 42%;
+}
+
+@media (min-width: 768px) {
+  .browse-dress-style__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .browse-dress-style {
+    padding-block: 16px 80px;
+  }
+
+  .browse-dress-style__panel {
+    padding: 70px 64px 76px;
+    border-radius: var(--radius-section-desktop);
+  }
+
+  .browse-dress-style h2 {
+    max-width: none;
+    font-size: 48px;
+  }
+
+  .browse-dress-style__grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 64px;
+  }
+
+  .dress-style-card {
+    min-height: 289px;
+  }
+
+  .dress-style-card--casual,
+  .dress-style-card--gym {
+    grid-column: span 2;
+  }
+
+  .dress-style-card--formal,
+  .dress-style-card--party {
+    grid-column: span 3;
+  }
+
+  .dress-style-card h3 {
+    padding: 28px 36px;
+    font-size: 36px;
+  }
+
+  .dress-style-card--casual img {
+    object-position: center 44%;
+    transform: translate(74%, -1%) scale(2.22);
+    transform-origin: center 44%;
+  }
+
+  .dress-style-card--formal img {
+    object-position: center 42%;
+    transform: translate(30%, 11%) scale(1.56);
+    transform-origin: center 42%;
+  }
+
+  .dress-style-card--party img {
+    object-position: center 42%;
+    transform: translate(12%, -7%) scale(1.3);
+    transform-origin: center 42%;
+  }
+
+  .dress-style-card--gym img {
+    object-position: center 42%;
+    transform: translate(20%, 11%) scale(1.38);
+    transform-origin: center 42%;
+  }
+}

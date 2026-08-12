@@ -1,0 +1,234 @@
+.hero-section {
+  overflow: hidden;
+  background-color: var(--color-surface);
+}
+
+.hero-section__container {
+  position: relative;
+  display: flex;
+  min-height: 853px;
+  flex-direction: column;
+  padding-top: 40px;
+}
+
+.hero-section__content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 358px;
+}
+
+.hero-section h1 {
+  max-width: 315px;
+  font-family: var(--font-family-heading);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 34px;
+  letter-spacing: 0;
+}
+
+.hero-section p {
+  max-width: 358px;
+  margin-top: 20px;
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.hero-section__cta {
+  display: inline-flex;
+  width: 100%;
+  height: 52px;
+  max-width: 358px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 24px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-primary);
+  color: var(--color-background);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.hero-section__stats {
+  display: flex;
+  width: min(100%, 278px);
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 27px;
+  margin: 20px auto 0;
+}
+
+.hero-section__stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-section__stat:nth-child(3) {
+  flex-basis: 103px;
+}
+
+.hero-section__stat dt {
+  color: var(--color-text-primary);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.hero-section__stat dd {
+  margin-top: 4px;
+  color: var(--color-text-secondary);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.hero-section__media {
+  position: relative;
+  flex: 1;
+  min-height: 430px;
+  margin-top: 22px;
+}
+
+.hero-section__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+.hero-section__star {
+  position: absolute;
+  z-index: 2;
+  display: block;
+  background-color: var(--color-primary);
+  clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%);
+}
+
+.hero-section__star--small {
+  top: 132px;
+  left: 8px;
+  width: 44px;
+  height: 44px;
+}
+
+.hero-section__star--large {
+  top: 32px;
+  right: 20px;
+  width: 76px;
+  height: 76px;
+}
+
+@media (min-width: 768px) {
+  .hero-section__content {
+    max-width: 596px;
+  }
+
+  .hero-section__stats {
+    margin-inline: 0;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-section__container {
+    display: grid;
+    grid-template-columns: 596px minmax(0, 1fr);
+    height: 663px;
+    min-height: 663px;
+    align-items: flex-start;
+    padding-top: 0;
+  }
+
+  .hero-section__content {
+    flex: 0 0 596px;
+    max-width: 596px;
+    padding-top: 103px;
+  }
+
+  .hero-section h1 {
+    max-width: 577px;
+    font-size: 64px;
+    line-height: 64px;
+  }
+
+  .hero-section p {
+    max-width: 545px;
+    margin-top: 32px;
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .hero-section__cta {
+    width: 210px;
+    margin-top: 32px;
+  }
+
+  .hero-section__stats {
+    width: 596px;
+    height: 74px;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 32px;
+    margin-top: 48px;
+  }
+
+  .hero-section__stat {
+    align-items: flex-start;
+    min-width: 0;
+    padding-right: 32px;
+    border-right: 1px solid var(--color-border-primary);
+  }
+
+  .hero-section__stat:last-child {
+    border-right: 0;
+    padding-right: 0;
+  }
+
+  .hero-section__stat:nth-child(3) {
+    flex-basis: auto;
+  }
+
+  .hero-section__stat dt {
+    font-size: 40px;
+  }
+
+  .hero-section__stat dd {
+    font-size: 16px;
+  }
+
+  .hero-section__media {
+    align-self: flex-start;
+    flex: 1 1 auto;
+    height: 663px;
+    min-height: 0;
+    margin-top: 0;
+  }
+
+  .hero-section__media img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+    transform: scale(1.06);
+    transform-origin: center bottom;
+  }
+
+  .hero-section__star--small {
+    top: 250px;
+    left: 46px;
+    width: 56px;
+    height: 56px;
+  }
+
+  .hero-section__star--large {
+    top: 108px;
+    right: 54px;
+    width: 104px;
+    height: 104px;
+  }
+}

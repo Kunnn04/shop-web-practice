@@ -1,0 +1,68 @@
+.brand-bar {
+  background-color: var(--color-primary);
+}
+
+.brand-bar__container {
+  display: flex;
+  min-height: 146px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 20px 34px;
+  padding-block: 32px;
+}
+
+.brand-bar__logo {
+  width: auto;
+  object-fit: contain;
+}
+
+.brand-bar__logo--versace {
+  height: 24px;
+}
+
+.brand-bar__logo--zara {
+  height: 24px;
+}
+
+.brand-bar__logo--gucci {
+  height: 24px;
+}
+
+.brand-bar__logo--prada {
+  height: 21px;
+}
+
+.brand-bar__logo--calvin-klein {
+  height: 23px;
+}
+
+@media (min-width: 1024px) {
+  .brand-bar__container {
+    min-height: 122px;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 48px;
+    padding-block: 0;
+  }
+
+  .brand-bar__logo--versace {
+    height: 34px;
+  }
+
+  .brand-bar__logo--zara {
+    height: 32px;
+  }
+
+  .brand-bar__logo--gucci {
+    height: 34px;
+  }
+
+  .brand-bar__logo--prada {
+    height: 32px;
+  }
+
+  .brand-bar__logo--calvin-klein {
+    height: 33px;
+  }
+}
